@@ -186,6 +186,7 @@ function Classes() {
                         variant="outlined"
                         color="secondary"
                         size="small"
+                        className="btn-shimmer"
                       >
                         {item.cta}
                       </Button>

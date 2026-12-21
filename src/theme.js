@@ -127,33 +127,40 @@ const theme = createTheme({
         containedPrimary: {
           backgroundColor: "#b18a43",
           color: "#ffffff",
-          boxShadow: "0 4px 14px rgba(177, 138, 67, 0.22)",
+          boxShadow: "0 4px 16px rgba(177, 138, 67, 0.28)",
           "&:hover": {
             backgroundColor: "#967334",
             color: "#ffffff",
-            boxShadow: "0 8px 24px rgba(177, 138, 67, 0.34)",
+            boxShadow:
+              "0 0 22px rgba(177, 138, 67, 0.52), 0 8px 24px rgba(177, 138, 67, 0.38)",
           },
         },
         outlinedSecondary: {
-          backgroundColor: "transparent",
+          backgroundColor: "#fff6ef",
           color: "#302a28",
-          borderColor: "rgba(48, 42, 40, 0.35)",
+          border: "1.5px solid rgba(177, 138, 67, 0.65)",
+          boxShadow:
+            "0 0 14px rgba(177, 138, 67, 0.28), inset 0 0 8px rgba(201, 165, 98, 0.14)",
           "&:hover": {
-            backgroundColor: "#f7ece2",
-            color: "#302a28",
-            borderColor: "#b18a43",
-            boxShadow: "0 6px 18px rgba(48, 42, 40, 0.08)",
+            backgroundColor: "#b18a43",
+            color: "#ffffff",
+            border: "1.5px solid #c9a562",
+            boxShadow:
+              "0 0 24px rgba(177, 138, 67, 0.58), 0 6px 20px rgba(201, 165, 98, 0.36)",
           },
         },
         outlinedPrimary: {
-          backgroundColor: "transparent",
+          backgroundColor: "#fff6ef",
           color: "#302a28",
-          borderColor: "rgba(48, 42, 40, 0.35)",
+          border: "1.5px solid rgba(177, 138, 67, 0.65)",
+          boxShadow:
+            "0 0 14px rgba(177, 138, 67, 0.28), inset 0 0 8px rgba(201, 165, 98, 0.14)",
           "&:hover": {
-            backgroundColor: "#f7ece2",
-            color: "#302a28",
-            borderColor: "#b18a43",
-            boxShadow: "0 6px 18px rgba(48, 42, 40, 0.08)",
+            backgroundColor: "#b18a43",
+            color: "#ffffff",
+            border: "1.5px solid #c9a562",
+            boxShadow:
+              "0 0 24px rgba(177, 138, 67, 0.58), 0 6px 20px rgba(201, 165, 98, 0.36)",
           },
         },
         sizeSmall: {
