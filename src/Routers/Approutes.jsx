@@ -17,7 +17,7 @@ import NotFound from "../pages/NotFound";
 function Approutes() {
   return (
     <Routes>
-      <Route path="/" element={<Login />} />
+      <Route path="/" element={<Home />} />
       <Route path="/home" element={<Home />} />
       <Route path="/about" element={<About />} />
       <Route path="/classes" element={<Classes />} />

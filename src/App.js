@@ -11,8 +11,7 @@ import "./Assets/Css/global.css";
 
 function AppShell() {
   const { pathname } = useLocation();
-  const isAuthPage =
-    pathname === "/" || pathname === "/login" || pathname === "/signup";
+  const isAuthPage = pathname === "/login" || pathname === "/signup";
 
   return (
     <div className="tandora-app">
