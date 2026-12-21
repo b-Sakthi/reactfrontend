@@ -11,15 +11,15 @@ import "./Assets/Css/global.css";
 
 function AppShell() {
   const { pathname } = useLocation();
-  const isLoginPage = pathname === "/" || pathname === "/login";
-  const hideFooter = isLoginPage || pathname === "/signup";
+  const isAuthPage =
+    pathname === "/" || pathname === "/login" || pathname === "/signup";
 
   return (
     <div className="tandora-app">
       <ScrollToTop />
-      <Navbar minimalAuth={isLoginPage} />
+      <Navbar minimalAuth={isAuthPage} />
       <Approutes />
-      {!hideFooter && <Footer />}
+      {!isAuthPage && <Footer />}
     </div>
   );
 }

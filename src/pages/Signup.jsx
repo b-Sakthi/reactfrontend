@@ -10,6 +10,7 @@ import {
 import Visibility from "@mui/icons-material/Visibility";
 import VisibilityOff from "@mui/icons-material/VisibilityOff";
 import PageLoader from "../components/PageLoader";
+import loginIllustration from "../Assets/Images/login-illustration.jpg";
 import "../Assets/Css/auth.css";
 
 const NAME_PATTERN = /^[A-Za-z\s]+$/;
@@ -122,8 +123,17 @@ function Signup() {
     <PageLoader title="Tandora | Sign Up">
       <section className="section auth-section">
         <div className="tandora-container">
-          <Grid container justifyContent="center">
-            <Grid size={{ xs: 12, sm: 10, md: 8, lg: 5 }}>
+          <Grid container spacing={{ xs: 4, lg: 5 }} alignItems="center">
+            <Grid size={{ xs: 12, lg: 6 }} order={{ xs: 2, lg: 1 }}>
+              <div className="auth-media">
+                <img
+                  src={loginIllustration}
+                  alt="Editorial champagne-gold and espresso illustration of a dancer encircled by flowing ribbon arcs"
+                />
+              </div>
+            </Grid>
+
+            <Grid size={{ xs: 12, lg: 6 }} order={{ xs: 1, lg: 2 }}>
               <div className="form-card auth-card">
                 <div className="auth-header">
                   <span className="eyebrow">Join Tandora</span>
