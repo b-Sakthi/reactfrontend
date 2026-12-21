@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Home Page: Hero Section & Decorative Floating Orbs
+   ========================================================================== */
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 4rem;
+}
+
+.hero-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-section > .tandora-container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-media {
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  background: var(--surface-sand);
+  animation: imageSlideReveal 0.9s var(--ease-graceful) 0.18s both;
+}
+
+.hero-media img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 620px;
+  object-fit: cover;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(177, 138, 67, 0.24);
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(177, 138, 67, 0.14),
+    rgba(177, 138, 67, 0) 70%
+  );
+  animation: gentleFloat 8s ease-in-out infinite alternate;
+}
+
+.hero-orb-1 {
+  width: 260px;
+  height: 260px;
+  top: -60px;
+  right: 6%;
+}
+
+.hero-orb-2 {
+  width: 140px;
+  height: 140px;
+  bottom: 24px;
+  right: 42%;
+  animation-duration: 10s;
+  animation-delay: -3s;
+}
+
+.hero-orb-3 {
+  width: 90px;
+  height: 90px;
+  top: 22%;
+  left: -30px;
+  border-style: dashed;
+  border-color: rgba(177, 138, 67, 0.28);
+  animation-duration: 12s;
+  animation-delay: -5s;
+}
+
+/* Hero Staggered Entrances */
+.hero-content .eyebrow {
+  animation: fadeSlideUp 0.6s var(--ease-graceful) 0.04s both;
+}
+
+.hero-content h1 {
+  animation: fadeSlideUp 0.65s var(--ease-graceful) 0.12s both;
+}
+
+.hero-content .lead {
+  animation: fadeSlideUp 0.65s var(--ease-graceful) 0.22s both;
+}
+
+.hero-content .btn-group-tandora {
+  animation: fadeSlideUp 0.65s var(--ease-graceful) 0.32s both;
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding-block: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-orb {
+    animation: none !important;
+  }
+}

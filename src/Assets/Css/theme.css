@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Design Tokens & Theme Variables (Champagne Gold & Cream)
+   ========================================================================== */
+
+:root {
+  /* Surfaces & Backgrounds */
+  --bg-ivory: #fff6ef;
+  --surface-sand: #f7ece2;
+  --surface-white: #ffffff;
+
+  /* Text & Ink */
+  --text-espresso: #302a28;
+  --text-espresso-80: rgba(48, 42, 40, 0.8);
+
+  /* Champagne Gold Accents */
+  --accent-gold: #b18a43;
+  --accent-gold-hover: #967334;
+
+  /* Borders */
+  --border-subtle: rgba(48, 42, 40, 0.08);
+  --border-card: rgba(48, 42, 40, 0.1);
+  --border-outline: rgba(48, 42, 40, 0.35);
+
+  /* Footer Tokens */
+  --footer-text-85: rgba(255, 246, 239, 0.85);
+  --footer-text-72: rgba(255, 246, 239, 0.72);
+  --footer-text-60: rgba(255, 246, 239, 0.6);
+  --footer-divider: rgba(255, 246, 239, 0.15);
+
+  /* Typography */
+  --font-sans:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-btn: 12px;
+  --radius-card: 18px;
+  --radius-media: 24px;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px rgba(48, 42, 40, 0.06);
+  --shadow-hover: 0 14px 36px rgba(48, 42, 40, 0.1);
+
+  /* Layout & Gutters */
+  --container-max: 1280px;
+  --gutter-desktop: 80px;
+  --gutter-tablet: 32px;
+  --gutter-mobile: 20px;
+
+  /* Motion & Transitions */
+  --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-graceful: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 0.25s;
+}

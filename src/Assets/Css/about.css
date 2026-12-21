@@ -1,0 +1,96 @@
+/* ==========================================================================
+   About Page: Studio Milestones Timeline
+   ========================================================================== */
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  padding-left: 2.25rem;
+  max-width: 860px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    var(--accent-gold),
+    rgba(177, 138, 67, 0.25)
+  );
+  transform-origin: top center;
+}
+
+.timeline-item {
+  position: relative;
+  background-color: var(--surface-sand);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-card);
+  padding: 1.5rem 1.75rem;
+  transition:
+    transform 0.4s var(--ease-graceful),
+    box-shadow 0.4s var(--ease-graceful),
+    border-color 0.35s ease;
+  animation: fadeSlideUp 0.6s var(--ease-graceful) both;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.25rem;
+  top: 1.7rem;
+  width: 12px;
+  height: 12px;
+  margin-left: 4px;
+  border-radius: 50%;
+  background-color: var(--bg-ivory);
+  border: 2.5px solid var(--accent-gold);
+  box-shadow: 0 0 0 4px var(--bg-ivory);
+  transition:
+    background-color 0.35s ease,
+    transform 0.35s var(--ease-graceful);
+}
+
+.timeline-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(177, 138, 67, 0.35);
+}
+
+.timeline-item:hover::before {
+  background-color: var(--accent-gold);
+  transform: scale(1.2);
+}
+
+.timeline-year {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--surface-white);
+  background-color: var(--accent-gold);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+@media (max-width: 430px) {
+  .timeline-item {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .timeline {
+    padding-left: 1.75rem;
+  }
+
+  .timeline-item::before {
+    left: -1.75rem;
+  }
+}

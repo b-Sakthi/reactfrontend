@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Contact Page: Contact Info Cards
+   ========================================================================== */
+
+.contact-info-list {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--surface-sand);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-btn);
+  transition:
+    transform 0.35s var(--ease-graceful),
+    box-shadow 0.35s var(--ease-graceful),
+    border-color 0.35s ease;
+  animation: fadeSlideUp 0.6s var(--ease-graceful) both;
+}
+
+.contact-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+  border-color: rgba(177, 138, 67, 0.3);
+}
+
+.contact-item img {
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  transition: transform 0.35s var(--ease-graceful);
+}
+
+.contact-item:hover img {
+  transform: scale(1.1);
+}
+
+.contact-item small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-gold-hover);
+  margin-bottom: 0.15rem;
+}

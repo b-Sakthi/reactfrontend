@@ -1,0 +1,205 @@
+/* ==========================================================================
+   Site Header & Primary Navigation
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: rgba(255, 246, 239, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88px;
+  gap: 1.5rem;
+  padding-inline: 0 !important;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-espresso);
+  font-weight: 700;
+  font-size: 1.375rem;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  padding-block: 0.25rem;
+}
+
+.brand-logo:hover,
+.brand-logo:focus-visible {
+  color: var(--text-espresso);
+}
+
+.brand-logo img {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  transition: transform 0.4s var(--ease-graceful);
+}
+
+.brand-logo:hover img {
+  transform: scale(1.06) rotate(-4deg);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0.25rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a.nav-link-item {
+  position: relative;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-espresso);
+  padding: 0.45rem 0.2rem;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-links a.nav-link-item::after {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  right: 0.2rem;
+  bottom: 0.15rem;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--accent-gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s var(--ease-graceful);
+}
+
+.nav-links a.nav-link-item:hover,
+.nav-links a.nav-link-item:focus-visible,
+.nav-links a.nav-link-item.active {
+  color: var(--accent-gold);
+}
+
+.nav-links a.nav-link-item:hover::after,
+.nav-links a.nav-link-item:focus-visible::after,
+.nav-links a.nav-link-item.active::after {
+  transform: scaleX(1);
+}
+
+.nav-auth {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-left: 0.5rem;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0.45rem 1.05rem;
+  border-radius: 10px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition),
+    color var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition),
+    transform var(--transition);
+}
+
+.nav-btn:hover {
+  transform: translateY(-1px);
+}
+
+.nav-btn-login {
+  background-color: var(--surface-sand);
+  color: var(--text-espresso);
+  border-color: var(--border-outline);
+}
+
+.nav-btn-login:hover,
+.nav-btn-login:focus-visible,
+.nav-btn-login.active {
+  background-color: var(--surface-white);
+  color: var(--accent-gold-hover);
+  border-color: var(--accent-gold);
+  box-shadow: 0 4px 12px rgba(48, 42, 40, 0.08);
+}
+
+.nav-btn-signup {
+  background-color: var(--accent-gold);
+  color: var(--surface-white);
+  box-shadow: 0 3px 10px rgba(177, 138, 67, 0.22);
+}
+
+.nav-btn-signup:hover,
+.nav-btn-signup:focus-visible,
+.nav-btn-signup.active {
+  background-color: var(--accent-gold-hover);
+  color: var(--surface-white);
+  box-shadow: 0 6px 16px rgba(177, 138, 67, 0.32);
+}
+
+.mobile-menu-btn {
+  border: 1.5px solid var(--border-outline) !important;
+  border-radius: 10px !important;
+  padding: 0.4rem 0.55rem !important;
+  color: var(--text-espresso) !important;
+  background-color: var(--surface-sand) !important;
+}
+
+.mobile-menu-btn:hover {
+  border-color: var(--accent-gold) !important;
+  background-color: var(--surface-white) !important;
+}
+
+@media (max-width: 1199.98px) {
+  .nav-links {
+    gap: 0.25rem 0.85rem;
+  }
+
+  .nav-auth {
+    margin-left: 0.25rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .header-toolbar {
+    min-height: 72px;
+  }
+}
+
+@media (max-width: 430px) {
+  .brand-logo {
+    font-size: 1.15rem;
+    letter-spacing: 1.2px;
+  }
+}
+
+@media (max-width: 375px) {
+  .brand-logo {
+    font-size: 1.05rem;
+    gap: 8px;
+  }
+
+  .brand-logo img {
+    width: 30px;
+    height: 30px;
+  }
+}

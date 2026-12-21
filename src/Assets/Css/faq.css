@@ -1,0 +1,18 @@
+/* ==========================================================================
+   FAQ Page: Accordion Layout
+   ========================================================================== */
+
+.faq-section .section-header {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.faq-list {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.faq-actions {
+  justify-content: center;
+  margin-top: 2.5rem;
+}

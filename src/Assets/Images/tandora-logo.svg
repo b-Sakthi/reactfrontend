@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tandora Kinetic Dance Crest">
+  <!-- Deep espresso circular stage medallion -->
+  <circle cx="18" cy="18" r="17" fill="#302A28"/>
+  <!-- Subtle outer gold stage ring -->
+  <circle cx="18" cy="18" r="14.5" stroke="#B18A43" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 2.5"/>
+  <!-- Sweeping dual-ribbon arabesque / kinetic spiral -->
+  <path d="M8.5 23.5C11 16.5 16.5 11.5 24.5 11C21.5 14 19 18 19.5 23.5C19.8 26.2 22 28 25.5 27.5" stroke="#B18A43" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.5 26.5C15.5 25.5 18 21.5 18 16.5C18 13.2 15.8 10.5 12.5 9.5" stroke="#FFF6EF" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Poised dancer head / spotlight spark -->
+  <circle cx="22.5" cy="8.5" r="2.1" fill="#FFF6EF"/>
+  <!-- Subtle floor spotlight arc -->
+  <path d="M12.5 28.5C15.8 29.8 20.2 29.8 23.5 28.5" stroke="#B18A43" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>

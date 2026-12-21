@@ -1,0 +1,28 @@
+/* ==========================================================================
+   Gallery Page: Media Figures & Section Target Highlights
+   ========================================================================== */
+
+.gallery-item figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  height: 100%;
+}
+
+.gallery-item figcaption {
+  font-weight: 700;
+  color: var(--text-espresso);
+}
+
+.gallery-item .card-media img {
+  transition: transform 0.65s var(--ease-graceful);
+}
+
+.gallery-item:hover .card-media img {
+  transform: scale(1.06);
+}
+
+.gallery-section:target .section-header {
+  animation: targetPulse 1.2s var(--ease-graceful) 1;
+}

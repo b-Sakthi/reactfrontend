@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Auth Pages (Login, Sign Up, Forgot Password)
+   ========================================================================== */
+
+.auth-section {
+  padding-block: 4rem;
+}
+
+.auth-card {
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.auth-header h1 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+}
+
+.auth-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: -0.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.auth-link {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-gold-hover);
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.auth-footer-note {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+  font-size: 0.9375rem;
+  margin-bottom: 0;
+}
+
+.auth-media {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  background: var(--surface-sand);
+}
+
+.auth-media img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 580px;
+  height: auto;
+  object-fit: contain;
+}

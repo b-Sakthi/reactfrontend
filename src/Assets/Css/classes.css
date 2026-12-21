@@ -1,0 +1,7 @@
+/* ==========================================================================
+   Classes Page: Discipline Cards & Target Highlights
+   ========================================================================== */
+
+.class-card-target:target {
+  animation: targetPulse 1.2s var(--ease-graceful) 1;
+}
