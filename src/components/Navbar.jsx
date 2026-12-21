@@ -18,7 +18,7 @@ import tandoraLogo from "../Assets/Images/tandora-logo.svg";
 import "../Assets/Css/navbar.css";
 
 const NAV_ITEMS = [
-  { label: "Home", to: "/" },
+  { label: "Home", to: "/home" },
   { label: "About", to: "/about" },
   { label: "Types of Classes", to: "/classes" },
   { label: "Appointment", to: "/appointment" },
@@ -37,7 +37,7 @@ function Navbar({ minimalAuth = false }) {
     <AppBar position="sticky" className="site-header" component="header">
       <div className="tandora-container">
         <Toolbar disableGutters className="header-toolbar">
-          <Link className="brand-logo" to="/">
+          <Link className="brand-logo" to={minimalAuth ? "/" : "/home"}>
             <img
               src={tandoraLogo}
               alt="TANDORA Symbol"
@@ -59,7 +59,7 @@ function Navbar({ minimalAuth = false }) {
                   <li key={item.to}>
                     <NavLink
                       to={item.to}
-                      end={item.to === "/"}
+                      end={item.to === "/home"}
                       className={({ isActive }) =>
                         `nav-link-item${isActive ? " active" : ""}`
                       }
@@ -122,7 +122,7 @@ function Navbar({ minimalAuth = false }) {
         >
           <Link
             className="brand-logo"
-            to="/"
+            to={minimalAuth ? "/" : "/home"}
             onClick={toggleDrawer(false)}
             style={{ fontSize: "1.1rem" }}
           >
@@ -150,7 +150,7 @@ function Navbar({ minimalAuth = false }) {
                 <ListItemButton
                   component={NavLink}
                   to={item.to}
-                  end={item.to === "/"}
+                  end={item.to === "/home"}
                   onClick={toggleDrawer(false)}
                   sx={{
                     borderRadius: "10px",

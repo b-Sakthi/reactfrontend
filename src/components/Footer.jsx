@@ -13,7 +13,7 @@ function Footer() {
           </div>
 
           <nav className="footer-links" aria-label="Footer Navigation">
-            <NavLink to="/" end>
+            <NavLink to="/home" end>
               Home
             </NavLink>
             <NavLink to="/about">About</NavLink>

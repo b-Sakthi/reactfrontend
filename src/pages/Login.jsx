@@ -74,7 +74,7 @@ function Login() {
     setValues({ email: "", password: "" });
 
     window.setTimeout(() => {
-      navigate("/");
+      navigate("/home");
     }, 1200);
   };
 

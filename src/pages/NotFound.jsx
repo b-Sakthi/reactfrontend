@@ -23,7 +23,7 @@ function NotFound() {
           >
             <Button
               component={Link}
-              to="/"
+              to="/home"
               variant="contained"
               color="primary"
               className="btn-shimmer"
